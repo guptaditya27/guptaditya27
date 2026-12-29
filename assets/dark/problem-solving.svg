@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 198" width="100%" role="img" aria-label="Competitive Programming Record — 600+ Problems Solved, 1702 Peak LeetCode Rating, 17+ Contests">
+  <defs>
+    <pattern id="ps-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#151C2B" stroke-width="0.7" />
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .curve-anim { stroke-dasharray: 280; stroke-dashoffset: 280; animation: drawCurve 5.5s ease-in-out infinite; }
+      @keyframes drawCurve { 0% { stroke-dashoffset: 280; } 55% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .curve-anim { animation: none !important; stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="198" fill="#090B10" />
+  <rect width="1200" height="198" fill="url(#ps-grid)" />
+
+  
+  <line x1="26" y1="0" x2="26" y2="198" stroke="#2E3B54" stroke-width="1.6" />
+  <line x1="26" y1="0" x2="26" y2="198" stroke="#72F5C4" stroke-width="1.2" stroke-opacity="0.45" />
+  <line x1="26" y1="99" x2="64" y2="99" stroke="#72F5C4" stroke-width="1.3" />
+  <circle cx="26" cy="99" r="3.5" fill="#090B10" stroke="#72F5C4" stroke-width="1.5" />
+  <circle cx="64" cy="99" r="2.5" fill="#72F5C4" />
+
+  
+  <rect x="64" y="14" width="1120" height="170" rx="8" fill="#121722" stroke="#222C40" stroke-width="1.2" />
+
+  
+  <g transform="translate(96, 48)">
+    <text x="0" y="0" fill="#5B657A" font-size="9.8" letter-spacing="1.2" class="mono">CUMULATIVE VOLUME</text>
+    <text x="0" y="54" fill="#E8EDF5" font-size="42" font-weight="700" letter-spacing="-1" class="sans">600+</text>
+    <text x="0" y="80" fill="#8993A7" font-size="12.5" font-weight="500" class="sans">Algorithmic Problems Solved</text>
+    <text x="0" y="102" fill="#5B657A" font-size="10" letter-spacing="0.8" class="mono">LC · CF · CODECHEF · GFG</text>
+  </g>
+
+  <line x1="342" y1="40" x2="342" y2="158" stroke="#222C40" stroke-width="1" />
+
+  
+  <g transform="translate(374, 48)">
+    <text x="0" y="0" fill="#5B657A" font-size="9.8" letter-spacing="1.2" class="mono">CONTEST BENCHMARK</text>
+    <text x="0" y="54" fill="#72F5C4" font-size="42" font-weight="700" letter-spacing="-1" class="sans">1702</text>
+    <text x="0" y="80" fill="#8993A7" font-size="12.5" font-weight="500" class="sans">Peak LeetCode Rating</text>
+    <text x="0" y="102" fill="#5B657A" font-size="10" letter-spacing="0.8" class="mono">HANDLE // OFFADITYA_001</text>
+  </g>
+
+  <line x1="600" y1="40" x2="600" y2="158" stroke="#222C40" stroke-width="1" />
+
+  
+  <g transform="translate(632, 48)">
+    <text x="0" y="0" fill="#5B657A" font-size="9.8" letter-spacing="1.2" class="mono">TIMED EXECUTION</text>
+    <text x="0" y="54" fill="#8B8CFF" font-size="42" font-weight="700" letter-spacing="-1" class="sans">17+</text>
+    <text x="0" y="80" fill="#8993A7" font-size="12.5" font-weight="500" class="sans">Rated Coding Contests</text>
+    <text x="0" y="102" fill="#5B657A" font-size="10" letter-spacing="0.8" class="mono">GRAPHS · DP · TREES · GREEDY</text>
+  </g>
+
+  
+  <g transform="translate(860, 32)">
+    <rect x="0" y="0" width="298" height="134" rx="6" fill="#161D2B" stroke="#222C40" stroke-width="1" />
+    <text x="14" y="20" fill="#5B657A" font-size="9.2" letter-spacing="1.1" class="mono">ASYMPTOTIC DISCIPLINE</text>
+
+    
+    <line x1="22" y1="110" x2="278" y2="110" stroke="#2E3B54" stroke-width="1" />
+    <line x1="22" y1="36" x2="22" y2="110" stroke="#2E3B54" stroke-width="1" />
+
+    
+    <path d="M 22 108 Q 140 104 274 40" fill="none" stroke="#2E3B54" stroke-width="1" stroke-dasharray="3 4" />
+    <path d="M 22 108 Q 110 88 274 68" fill="none" stroke="#8B8CFF" stroke-width="1.3" stroke-opacity="0.7" />
+    <path d="M 22 106 Q 110 98 274 96" fill="none" stroke="#72F5C4" stroke-width="1.8" class="curve-anim" />
+
+    
+    <text x="236" y="42" fill="#5B657A" font-size="8.8" class="mono">O(n²)</text>
+    <text x="220" y="65" fill="#8B8CFF" font-size="8.8" class="mono">O(n log n)</text>
+    <text x="224" y="92" fill="#72F5C4" font-size="8.8" class="mono">O(log n)</text>
+
+    <circle r="2.8" fill="#72F5C4">
+      <animateMotion dur="4.6s" repeatCount="indefinite" path="M 22 106 Q 110 98 274 96" />
+    </circle>
+  </g>
+</svg>
