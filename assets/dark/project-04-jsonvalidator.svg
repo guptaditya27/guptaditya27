@@ -1,81 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="100%" role="img" aria-label="03 ParkSphere — Extensible C++ Intelligent Parking Management Engine">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="100%" role="img" aria-label="04 JSON Validator Engine — Recursive Python Schema Constraint Checker">
   <defs>
-    <pattern id="p3-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <pattern id="p4-grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#151C2B" stroke-width="0.7" />
     </pattern>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .wire { stroke-dasharray: 5 7; animation: p3Flow 3.8s linear infinite; }
-      .slotPulse { animation: p3Slot 3.2s ease-in-out infinite; }
-      @keyframes p3Flow { to { stroke-dashoffset: -48; } }
-      @keyframes p3Slot { 0%, 100% { fill-opacity: 0.14; stroke-opacity: 0.9; } 50% { fill-opacity: 0.42; stroke-opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { .wire, .slotPulse { animation: none !important; } }
+      .wire { stroke-dasharray: 5 7; animation: p4Flow 4.0s linear infinite; }
+      @keyframes p4Flow { to { stroke-dashoffset: -48; } }
+      @media (prefers-reduced-motion: reduce) { .wire { animation: none !important; } }
     </style>
   </defs>
 
   <rect width="1200" height="184" fill="#090B10" />
-  <rect width="1200" height="184" fill="url(#p3-grid)" />
+  <rect width="1200" height="184" fill="url(#p4-grid)" />
 
   
   <line x1="26" y1="0" x2="26" y2="184" stroke="#2E3B54" stroke-width="1.6" />
-  <line x1="26" y1="0" x2="26" y2="184" stroke="#8B8CFF" stroke-width="1.2" stroke-opacity="0.5" />
-  <line x1="26" y1="92" x2="64" y2="92" stroke="#8B8CFF" stroke-width="1.3" />
-  <circle cx="26" cy="92" r="3.5" fill="#090B10" stroke="#8B8CFF" stroke-width="1.5" />
-  <circle cx="64" cy="92" r="2.5" fill="#8B8CFF" />
+  <line x1="26" y1="0" x2="26" y2="184" stroke="#FFCB8E" stroke-width="1.2" stroke-opacity="0.45" />
+  <line x1="26" y1="92" x2="64" y2="92" stroke="#FFCB8E" stroke-width="1.3" />
+  <circle cx="26" cy="92" r="3.5" fill="#090B10" stroke="#FFCB8E" stroke-width="1.5" />
+  <circle cx="64" cy="92" r="2.5" fill="#FFCB8E" />
 
   
   <rect x="64" y="14" width="1120" height="156" rx="8" fill="#121722" stroke="#222C40" stroke-width="1.2" />
-  <rect x="65" y="14" width="220" height="2" fill="#8B8CFF" fill-opacity="0.85" />
+  <rect x="65" y="14" width="220" height="2" fill="#FFCB8E" fill-opacity="0.85" />
 
   
   <g transform="translate(96, 44)">
-    <text x="0" y="6" fill="#8B8CFF" font-size="14" font-weight="700" letter-spacing="1.2" class="mono">03 //</text>
-    <text x="54" y="6" fill="#E8EDF5" font-size="20" font-weight="700" letter-spacing="-0.3" class="sans">PARKSPHERE</text>
+    <text x="0" y="6" fill="#FFCB8E" font-size="14" font-weight="700" letter-spacing="1.2" class="mono">04 //</text>
+    <text x="54" y="6" fill="#E8EDF5" font-size="20" font-weight="700" letter-spacing="-0.3" class="sans">JSON VALIDATOR ENGINE</text>
 
     
-    <rect x="218" y="-11" width="152" height="22" rx="11" fill="#161D2B" stroke="#222C40" stroke-width="1" />
-    <circle cx="230" cy="0" r="2.6" fill="#8B8CFF" />
-    <text x="240" y="3.8" fill="#8B8CFF" font-size="9.5" letter-spacing="1" class="mono">OPEN SOURCE ↗</text>
+    <rect x="312" y="-11" width="156" height="22" rx="11" fill="#161D2B" stroke="#222C40" stroke-width="1" />
+    <circle cx="324" cy="0" r="2.6" fill="#FFCB8E" />
+    <text x="334" y="3.8" fill="#FFCB8E" font-size="9.5" letter-spacing="1" class="mono">AICTE–EDUSKILLS</text>
 
-    <text x="0" y="34" fill="#E8EDF5" font-size="13.5" font-weight="500" class="sans">Extensible Intelligent Parking Lot Management Engine</text>
-    <text x="0" y="57" fill="#8993A7" font-size="12.2" class="sans">Architected in C++ around SOLID contracts, modular OOP hierarchies,</text>
-    <text x="0" y="75" fill="#8993A7" font-size="12.2" class="sans">and STL containers (vector, unordered_map) for clean allocation logic.</text>
+    <text x="0" y="34" fill="#E8EDF5" font-size="13.5" font-weight="500" class="sans">Recursive Python Schema Constraint &amp; Diagnostics Engine</text>
+    <text x="0" y="57" fill="#8993A7" font-size="12.2" class="sans">Traverses nested JSON payloads recursively to enforce custom schema</text>
+    <text x="0" y="75" fill="#8993A7" font-size="12.2" class="sans">rules and emit structured, exact field-path validation diagnostics.</text>
 
-    <text x="0" y="106" fill="#5B657A" font-size="10.2" letter-spacing="1.1" class="mono">C++ · OOP · STL · SOLID · LOW-LEVEL DESIGN</text>
+    <text x="0" y="106" fill="#5B657A" font-size="10.2" letter-spacing="1.1" class="mono">PYTHON · RECURSION · SCHEMA DESIGN · DIAGNOSTICS</text>
   </g>
 
   
   <g transform="translate(592, 30)">
     <rect x="0" y="0" width="566" height="124" rx="6" fill="#161D2B" stroke="#222C40" stroke-width="1" />
-    <text x="16" y="21" fill="#5B657A" font-size="9.2" letter-spacing="1.2" class="mono">LLD TOPOLOGY // SLOT ALLOCATION &amp; STL INDEX</text>
+    <text x="16" y="21" fill="#5B657A" font-size="9.2" letter-spacing="1.2" class="mono">EXECUTION TRACE // RECURSIVE AST VALIDATION</text>
 
-    <line x1="126" y1="68" x2="402" y2="68" stroke="#8B8CFF" stroke-width="1.3" class="wire" />
+    
+    <path d="M 122 68 L 194 68 L 222 46 L 344 46 L 372 68 L 414 68" fill="none" stroke="#FFCB8E" stroke-width="1.3" class="wire" />
+    <path d="M 194 68 L 222 88 L 344 88 L 372 68" fill="none" stroke="#8B8CFF" stroke-width="1.2" class="wire" />
 
-    <g transform="translate(18, 48)">
-      <rect x="0" y="0" width="110" height="40" rx="4" fill="#121722" stroke="#2E3B54" stroke-width="1" />
-      <text x="55" y="24" text-anchor="middle" fill="#8993A7" font-size="9.5" class="mono">CONTRACTS</text>
+    <g transform="translate(18, 30)">
+      <rect x="0" y="20" width="104" height="36" rx="4" fill="#121722" stroke="#2E3B54" stroke-width="1" />
+      <text x="52" y="42" text-anchor="middle" fill="#8993A7" font-size="9.5" class="mono">PAYLOAD</text>
 
-      <rect x="140" y="0" width="116" height="40" rx="4" fill="#121722" stroke="#8B8CFF" stroke-width="1.1" />
-      <text x="198" y="24" text-anchor="middle" fill="#E8EDF5" font-size="9.5" class="mono">ALLOCATOR</text>
+      <rect x="204" y="0" width="124" height="30" rx="4" fill="#121722" stroke="#FFCB8E" stroke-width="1.1" />
+      <text x="266" y="19" text-anchor="middle" fill="#E8EDF5" font-size="9.2" class="mono">SCHEMA RULES</text>
 
-      <rect x="286" y="0" width="102" height="40" rx="4" fill="#121722" stroke="#72F5C4" stroke-width="1.1" />
-      <text x="337" y="24" text-anchor="middle" fill="#E8EDF5" font-size="9.5" class="mono">STL MAP</text>
+      <rect x="204" y="44" width="124" height="30" rx="4" fill="#121722" stroke="#8B8CFF" stroke-width="1.1" />
+      <text x="266" y="63" text-anchor="middle" fill="#E8EDF5" font-size="9.2" class="mono">RECURSIVE WALK</text>
 
-      
-      <g transform="translate(414, -4)">
-        <rect x="0" y="0" width="32" height="20" rx="3" fill="#121722" stroke="#2E3B54" />
-        <rect x="38" y="0" width="32" height="20" rx="3" fill="#72F5C4" stroke="#72F5C4" class="slotPulse" />
-        <rect x="76" y="0" width="32" height="20" rx="3" fill="#121722" stroke="#2E3B54" />
-        <rect x="0" y="26" width="32" height="20" rx="3" fill="#121722" stroke="#2E3B54" />
-        <rect x="38" y="26" width="32" height="20" rx="3" fill="#121722" stroke="#8B8CFF" />
-        <rect x="76" y="26" width="32" height="20" rx="3" fill="#121722" stroke="#2E3B54" />
-      </g>
+      <rect x="396" y="20" width="134" height="36" rx="4" fill="#121722" stroke="#72F5C4" stroke-width="1.1" />
+      <text x="463" y="42" text-anchor="middle" fill="#72F5C4" font-size="9.2" class="mono">PATH REPORT</text>
     </g>
 
-    <circle r="3" fill="#8B8CFF">
-      <animateMotion dur="3.9s" repeatCount="indefinite" path="M 128 68 L 402 68" />
+    <circle r="2.8" fill="#FFCB8E">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 122 68 L 194 68 L 222 46 L 344 46 L 372 68 L 414 68" />
     </circle>
-    <text x="16" y="109" fill="#5B657A" font-size="9.2" letter-spacing="0.8" class="mono">CLICK TO INSPECT // GITHUB.COM/GUPTADITYA27/PARKSPHERE</text>
+    <text x="16" y="109" fill="#5B657A" font-size="9.2" letter-spacing="0.8" class="mono">DESCRIPTION ONLY · INTERNSHIP DELIVERABLE (APR–JUN 2026)</text>
   </g>
 </svg>
